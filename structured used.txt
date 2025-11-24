@@ -1,0 +1,7 @@
+| Feature             | DSA Used                | Time Complexity |
+| ------------------- | ----------------------- | --------------- |
+| Login data          | Hash Map (Dict)         | O(1)            |
+| Temporary book list | List/Array              | O(n)            |
+| Search in program   | Linear Search           | O(n)            |
+| Search in SQL       | B-Tree Index            | O(log n)        |
+| Issue/Return        | Dictionary + SQL Update | O(1)            |
